@@ -1,0 +1,15 @@
+.env*
+*.local
+*.log
+*.pdf
+*.pem
+*.key
+*credentials*
+*secret*
+source-materials/
+private/
+.vscode/
+.idea/
+node_modules/
+.DS_Store
+Thumbs.db

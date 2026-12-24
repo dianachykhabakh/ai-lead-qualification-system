@@ -1,0 +1,32 @@
+[
+  {
+    "message": "Budget approved. Can we start the integration in May?",
+    "replied": false,
+    "model": {
+      "tier": "A",
+      "intent": "book kickoff",
+      "budget": "approved",
+      "timeline": "May"
+    }
+  },
+  {
+    "message": "What might a CRM integration cost?",
+    "replied": true,
+    "model": {
+      "tier": "B",
+      "intent": "request estimate",
+      "budget": "unknown",
+      "timeline": "unknown"
+    }
+  },
+  {
+    "message": "Would you buy our mailing list?",
+    "replied": false,
+    "model": {
+      "tier": "C",
+      "intent": "vendor pitch",
+      "budget": "unknown",
+      "timeline": "unknown"
+    }
+  }
+]

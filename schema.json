@@ -1,0 +1,31 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "tier",
+    "intent",
+    "budget",
+    "timeline"
+  ],
+  "properties": {
+    "tier": {
+      "enum": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "intent": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "budget": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "timeline": {
+      "type": "string",
+      "pattern": "\\S"
+    }
+  }
+}
